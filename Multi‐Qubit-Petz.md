@@ -10,7 +10,7 @@ Global Petz recovers **perfect fidelity**:
 | 7 | 0.854      | 1.000 | **1.17x** |
 
 **Edge**: Gain *rises* with entanglement. NISQ-ready.
-[Data](petz_multi_qubit_scaling.csv)
-Timestamp: 2026-03-06 15:00 CST
+
+[Data](https://github.com/betatester3016/QM-Concepts/blob/main/Concepts/Petz/petz_multi_qubit_scaling.csv) Timestamp: 2026-03-06 15:00 CST
 
 Source code: [petz_multi_qubit_scaling.py](https://github.com/betatester3016/QM-Concepts/blob/main/Concepts/Petz/petz_multi_qubit_scaling.py)
