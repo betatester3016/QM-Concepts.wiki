@@ -8,7 +8,7 @@ Kid-learning analogy: quantum "remembers" through noise via Petz map; classical 
 
 $$ \mathcal{R}_{\sigma, \mathcal{N}}(\rho) = \sigma^{1/2} \mathcal{N}^\dagger \left( (\mathcal{N}(\sigma))^{-1/2} \rho (\mathcal{N}(\sigma))^{-1/2} \right) \sigma^{1/2} $$
 
-### Simmulation
+### Simulation
 
 **100 Reps (t=0-20, step 0.2)**:
 
