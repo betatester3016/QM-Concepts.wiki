@@ -15,12 +15,12 @@ Kid-learning analogy: quantum "remembers" through noise via Petz map; classical 
 
 Slower decay? 178x mean advantage.
 
-## Reproduce
+### Reproduce
 - `sim_petz_vs_classical.py`: Core loop
 - `qec_comparison_100reps.csv`: Raw data
 - `slower_decay_plot.png`: Visualize
 
-## Next
+### Next
 - Hardware port (Qiskit)
 - PyTorch hybrid
 - Patent "Loopable Petz for QML"
