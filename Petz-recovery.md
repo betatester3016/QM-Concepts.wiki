@@ -17,14 +17,13 @@ Slower decay? 178x mean advantage.
 
 ![graph 01](https://github.com/betatester3016/QM-Concepts/blob/main/Concepts/Petz/slower_decay_01.png)
 
+
+
 ### Reproduce
-- `sim_petz_vs_classical.py`: Core loop
+
+- [sim_petz_vs_classical.py](https://github.com/betatester3016/QM-Concepts/blob/main/Concepts/Petz/sim_petz_vs_classical.py) Core loop
+
 - `qec_comparison_100reps.csv`: Raw data
-Visualize
 
-### Next
-- Hardware port (Qiskit)
-- PyTorch hybrid
-- Patent "Loopable Petz for QML"
 
-Fork, PRs welcome. Saw it first.
+
