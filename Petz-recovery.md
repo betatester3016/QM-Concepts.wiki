@@ -16,12 +16,12 @@ This is my sim-proven model.
 | 50   | ~0.52   | ~0.01     |
 | 100  | 0.397   | 0.001     |
 
-Slower decay? 178x mean advantage.
-
 - [Results](https://github.com/betatester3016/QM-Concepts/blob/main/Concepts/Petz/sim_petz_vs_classical.py_results.csv) Raw data CVS file
 
 ### Graphical representation
 ![graph 01](https://github.com/betatester3016/QM-Concepts/blob/main/Concepts/Petz/slower_decay_01.png)
+
+Slower decay results in 178x mean advantage.
 
 ### Reproduction
 
