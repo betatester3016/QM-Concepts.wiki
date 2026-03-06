@@ -18,7 +18,7 @@ $$ \mathcal{R}_{\sigma, \mathcal{N}}(\rho) = \sigma^{1/2} \mathcal{N}^\dagger \l
 | 50   | ~0.52   | ~0.01     |
 | 100  | 0.397   | 0.001     |
 
-- [Results](https://github.com/betatester3016/QM-Concepts/blob/main/Concepts/Petz/sim_petz_vs_classical.py_results.csv) Raw data CVS file
+- [Results](https://github.com/betatester3016/QM-Concepts/blob/main/Concepts/Petz/sim_petz_vs_classical.py_results.csv) Raw data CSV file
 
 ### Graphical representation
 ![graph 01](https://github.com/betatester3016/QM-Concepts/blob/main/Concepts/Petz/slower_decay_01.png)
