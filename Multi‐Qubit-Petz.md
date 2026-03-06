@@ -13,4 +13,4 @@ Global Petz recovers **perfect fidelity**:
 [Data](petz_multi_qubit_scaling.csv)
 Timestamp: 2026-03-06 15:00 CST
 
-source: 
+Source code: [petz_multi_qubit_scaling.py](https://github.com/betatester3016/QM-Concepts/blob/main/Concepts/Petz/petz_multi_qubit_scaling.py)
