@@ -23,7 +23,7 @@ $$ \mathcal{R}_{\sigma, \mathcal{N}}(\rho) = \sigma^{1/2} \mathcal{N}^\dagger \l
 ### Graphical representation
 ![graph 01](https://github.com/betatester3016/QM-Concepts/blob/main/Concepts/Petz/slower_decay_01.png)
 
-Slower decay results in 178x mean advantage.
+Slower decay results in 397x mean advantage.
 
 ### Reproduction
 
