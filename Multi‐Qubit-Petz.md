@@ -1,4 +1,8 @@
-# Multi-Qubit Petz (GHZ, Phase Damping γ=0.2)
+# Quantum Memory Concepts
+
+## Multi-Qubit Petz (GHZ, Phase Damping γ=0.2)
+
+### Simulation
 
 Global Petz recovers **perfect fidelity**:
 
@@ -11,6 +15,8 @@ Global Petz recovers **perfect fidelity**:
 
 **Edge**: Gain *rises* with entanglement. NISQ-ready.
 
-[Data](https://github.com/betatester3016/QM-Concepts/blob/main/Concepts/Petz/petz_multi_qubit_scaling.csv) Timestamp: 2026-03-06 15:00 CST
+- [Results](https://github.com/betatester3016/QM-Concepts/blob/main/Concepts/Petz/petz_multi_qubit_scaling.csv) Timestamp: 2026-03-06 15:00 CST
 
-Source code: [petz_multi_qubit_scaling.py](https://github.com/betatester3016/QM-Concepts/blob/main/Concepts/Petz/petz_multi_qubit_scaling.py)
+### Reproduction
+
+- [petz_multi_qubit_scaling.py](https://github.com/betatester3016/QM-Concepts/blob/main/Concepts/Petz/petz_multi_qubit_scaling.py)
