@@ -16,6 +16,8 @@ This is my mental model, sim-proven.
 
 Slower decay? 178x mean advantage.
 
+- [Results](https://github.com/betatester3016/QM-Concepts/blob/main/Concepts/Petz/sim_petz_vs_classical.py_results.csv) Raw data CVS file
+
 ![graph 01](https://github.com/betatester3016/QM-Concepts/blob/main/Concepts/Petz/slower_decay_01.png)
 
 
@@ -24,7 +26,7 @@ Slower decay? 178x mean advantage.
 
 - [sim_petz_vs_classical.py](https://github.com/betatester3016/QM-Concepts/blob/main/Concepts/Petz/sim_petz_vs_classical.py) Core loop
 
-- `qec_comparison_100reps.csv`: Raw data
+
 
 
 
