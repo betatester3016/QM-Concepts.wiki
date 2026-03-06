@@ -4,7 +4,8 @@
 
 ###  The Insight
 
-Kid-learning analogy: quantum "remembers" through noise via Petz map; classical repetition drowns. My mental model, sim-proven.
+Kid-learning analogy: quantum "remembers" through noise via Petz map; classical repetition drowns. 
+This is my mental model, sim-proven.
 
 **100 Reps (t=0-20, step 0.2)**:
 | Reps | Quantum | Classical |
