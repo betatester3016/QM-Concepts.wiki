@@ -1,4 +1,4 @@
-markdown# Quantum Memory Concepts
+# Quantum Memory Concepts
 
 ## Petz recovery: fidelity advantage over classical repetition scales with noise. Scalable QEC candidate for AI learning on NISQ hardware.
 
@@ -22,6 +22,7 @@ $$ \mathcal{R}_{\sigma, \mathcal{N}}(\rho) = \sigma^{1/2} \mathcal{N}^\dagger \l
 | 0.50   | 1.000   | 0.707   | 1.41x | +28%           |
 
 Quantum fidelity holds at 1.000 across all noise levels. Classical degrades and plateaus at ~0.707 (1/√2). Advantage grows monotonically with noise.
+
 
 - [petz_noise_sweep_raw.csv](https://github.com/betatester3016/QM-Concepts/blob/main/Concepts/Petz/petz_noise_sweep_raw.csv) Raw simulation data
 - [petz_noise_sweep.xlsx](https://github.com/betatester3016/QM-Concepts/blob/main/Concepts/Petz/petz_noise_sweep.xlsx) Summary table
