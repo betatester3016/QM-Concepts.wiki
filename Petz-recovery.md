@@ -23,11 +23,15 @@ $$ \mathcal{R}_{\sigma, \mathcal{N}}(\rho) = \sigma^{1/2} \mathcal{N}^\dagger \l
 
 Quantum fidelity holds at 1.000 across all noise levels. Classical degrades and plateaus at ~0.707 (1/√2). Advantage grows monotonically with noise.
 
-
 - [petz_noise_sweep_raw.csv](https://github.com/betatester3016/QM-Concepts/blob/main/Concepts/Petz/petz_noise_sweep_raw.csv) Raw simulation data
 - [petz_noise_sweep.xlsx](https://github.com/betatester3016/QM-Concepts/blob/main/Concepts/Petz/petz_noise_sweep.xlsx) Summary table
 
-### Petz Recovery Scaling — N=1 to 5 Qubits
+### Reproduction
+
+- [sim_petz_vs_classical.py](https://github.com/betatester3016/QM-Concepts/blob/main/Concepts/Petz/sim_petz_vs_classical.py) Core loop
+
+
+## Petz Recovery Scaling — N=1 to 5 Qubits
 
 **GHZ state · Amplitude damping channel · 100 reps (t=0–20, ramped noise) · Raw unscaled results**
 
