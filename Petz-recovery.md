@@ -8,7 +8,7 @@ Classical error correction fights noise through repetition — majority vote win
 
 $$ \mathcal{R}_{\sigma, \mathcal{N}}(\rho) = \sigma^{1/2} \mathcal{N}^\dagger \left( (\mathcal{N}(\sigma))^{-1/2} \rho (\mathcal{N}(\sigma))^{-1/2} \right) \sigma^{1/2} $$
 
-### Simulation
+## Simulation
 
 ### Petz Recovery Scaling — N=1 to 5 Qubits
 
