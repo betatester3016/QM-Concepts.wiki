@@ -54,5 +54,5 @@ Quantum fidelity holds at 1.000 across all noise levels. Classical degrades and 
 
 ### Reproduction
 
-- [sim_petz_vs_classical.py](https://github.com/betatester3016/QM-Concepts/blob/main/Concepts/Petz/sim_petz_vs_classical.py) Core loop
+- [sim_petz_vs_classical.py](https://github.com/betatester3016/QM-Concepts/blob/main/Concepts/Petz/petz_multi_qubit_scaling.py) Multi qubit scaling.
 
