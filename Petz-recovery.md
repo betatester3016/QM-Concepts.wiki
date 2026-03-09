@@ -10,7 +10,7 @@ $$ \mathcal{R}_{\sigma, \mathcal{N}}(\rho) = \sigma^{1/2} \mathcal{N}^\dagger \l
 
 ### Simulation
 
-## Petz Recovery Scaling — N=1 to 5 Qubits
+### Petz Recovery Scaling — N=1 to 5 Qubits
 
 **GHZ state · Amplitude damping channel · 100 reps (t=0–20, ramped noise) · Raw unscaled results**
 
