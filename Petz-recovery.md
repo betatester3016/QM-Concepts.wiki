@@ -23,6 +23,9 @@ $$ \mathcal{R}_{\sigma, \mathcal{N}}(\rho) = \sigma^{1/2} \mathcal{N}^\dagger \l
 
 Quantum fidelity holds at 1.000 across all noise levels. Classical degrades and plateaus at ~0.707 (1/√2). Advantage grows monotonically with noise.
 
+- [petz_noise_sweep_raw.csv](link) Raw simulation data
+- [petz_noise_sweep.xlsx](link) Summary table
+
 ### Caveat
 
 Single qubit simulation, amplitude damping only. Real NISQ hardware involves multiple error types. Results establish structural behavior, not production performance claims.
