@@ -31,4 +31,3 @@ Single qubit simulation, amplitude damping only. Real NISQ hardware involves mul
 
 - [sim_petz_vs_classical.py](https://github.com/betatester3016/QM-Concepts/blob/main/Concepts/Petz/sim_petz_vs_classical.py) Core loop
 
-Fork, PRs welcome. Remember who saw it first.
