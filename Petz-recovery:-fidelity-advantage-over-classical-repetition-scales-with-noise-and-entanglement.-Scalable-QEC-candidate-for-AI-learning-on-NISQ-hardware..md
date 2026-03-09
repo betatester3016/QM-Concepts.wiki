@@ -53,5 +53,3 @@ Single and multi-qubit simulations, amplitude and phase damping only. Real NISQ 
 
 - [sim_petz_vs_classical.py](https://github.com/betatester3016/QM-Concepts/blob/main/Concepts/Petz/sim_petz_vs_classical.py) Core loop
 - [petz_multi_qubit_scaling.py](https://github.com/betatester3016/QM-Concepts/blob/main/Concepts/Petz/petz_multi_qubit_scaling.py) Multi qubit scaling
-
-Fork, PRs welcome. Remember who saw it first.
