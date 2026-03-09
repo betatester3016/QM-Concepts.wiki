@@ -10,27 +10,6 @@ $$ \mathcal{R}_{\sigma, \mathcal{N}}(\rho) = \sigma^{1/2} \mathcal{N}^\dagger \l
 
 ### Simulation
 
-**Single qubit · Amplitude damping channel · 100 reps (t=0–20, ramped noise) · Raw unscaled results**
-
-| p_base | Q Final | C Final | Ratio | Mean Advantage |
-|--------|---------|---------|-------|----------------|
-| 0.03   | 1.000   | 0.903   | 1.11x | +3%            |
-| 0.05   | 1.000   | 0.834   | 1.20x | +6%            |
-| 0.10   | 1.000   | 0.744   | 1.35x | +12%           |
-| 0.20   | 1.000   | 0.709   | 1.41x | +20%           |
-| 0.30   | 1.000   | 0.707   | 1.41x | +24%           |
-| 0.50   | 1.000   | 0.707   | 1.41x | +28%           |
-
-Quantum fidelity holds at 1.000 across all noise levels. Classical degrades and plateaus at ~0.707 (1/√2). Advantage grows monotonically with noise.
-
-- [petz_noise_sweep_raw.csv](https://github.com/betatester3016/QM-Concepts/blob/main/Concepts/Petz/petz_noise_sweep_raw.csv) Raw simulation data
-- [petz_noise_sweep.xlsx](https://github.com/betatester3016/QM-Concepts/blob/main/Concepts/Petz/petz_noise_sweep.xlsx) Summary table
-
-### Reproduction
-
-- [sim_petz_vs_classical.py](https://github.com/betatester3016/QM-Concepts/blob/main/Concepts/Petz/sim_petz_vs_classical.py) Core loop
-
-
 ## Petz Recovery Scaling — N=1 to 5 Qubits
 
 **GHZ state · Amplitude damping channel · 100 reps (t=0–20, ramped noise) · Raw unscaled results**
